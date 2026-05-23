@@ -1,0 +1,335 @@
+suite_name: furnish_smoke_v1.0.1-1
+cases:
+  - id: 1
+    title: 引导页连续点击继续后进入首页
+    module: 引导页
+    version: v1.0.1-1
+    precondition: 首次安装 app 后打开 app。
+    steps:
+      - 首次安装 app 后打开 app 进入引导页。
+      - 依次点击“继续”。
+      - 最后一个没有“继续”的页面点击“跳过”。
+    expected: 成功进入 app 首页。
+    automation_key: onboarding_continue_to_home
+    tags:
+      - smoke
+      - onboarding
+      - startup
+
+  - id: 2
+    title: 引导页点击跳过后直接进入首页
+    module: 引导页
+    version: v1.0.1-1
+    precondition: 首次安装 app 后打开 app。
+    steps:
+      - 首次安装 app 后打开 app 进入引导页。
+      - 直接点击右上角“跳过”。
+    expected: 成功结束引导并进入 app 首页。
+    automation_key: onboarding_skip_to_home
+    tags:
+      - smoke
+      - onboarding
+      - startup
+
+  - id: 3
+    title: 非会员且无筑点账号完成室内设计创作流程后跳转订阅页
+    module: 首页
+    version: v1.0.1-1
+    precondition: 当前 Apple ID 账号为非会员且没有任何筑点；引导页已结束，首页可正常进入，并且模拟器/设备相册中已准备可选择的测试图片。
+    steps:
+      - 点击首页上方的室内设计。
+      - 点击“上传图片”。
+      - 选择“从相册中选择”。
+      - 从相册选择一张图片并确认。
+      - 回到业务页后点击“继续”。
+      - 选择装修风格，当前自动化固定选择“现代简约风”，如果不可见则选择第一个可用风格。
+      - 点击“继续”。
+      - 选择设计模式“保留结构”。
+      - 点击“开始创作”。
+    expected: 点击“开始创作”后因账号无筑点跳转至订阅页。
+    automation_key: interior_design_room_photo_from_gallery
+    tags:
+      - smoke
+      - home
+      - interior-design
+      - gallery-upload
+      - subscription
+
+  - id: 4
+    title: 非会员完成变换风格创作流程后跳转订阅页
+    module: 首页
+    version: v1.0.1-1
+    precondition: 当前 Apple ID 账号为非会员且没有任何筑点；引导页已结束，首页可正常进入；模拟器/设备相册中已准备至少 2 张可选择的测试图片。
+    steps:
+      - 进入首页，点击"变换风格"功能卡片。
+      - 点击参考图上传区域，从相册选择一张参考风格图片然后点击“继续”。
+      - 点击房间图上传区域，从相册选择一张图。
+      - 等待房间图片上传完成后，点击"开始风格转换"。
+    expected: 点击"开始风格转换"后因账号无筑点跳转至订阅页。
+    automation_key: style_transform_room_photo_from_gallery
+    tags:
+      - smoke
+      - home
+      - style-transform
+      - gallery-upload
+      - subscription
+
+  - id: 5
+    title: 非会员完成更换软装创作流程后跳转订阅页
+    module: 首页
+    version: v1.0.1-1
+    precondition: 当前 Apple ID 账号为非会员且没有任何筑点；引导页已结束，首页可正常进入；模拟器/设备相册中已有可供选择的测试图片。
+    steps:
+      - 进入首页，点击"更换软装"功能卡片。
+      - 点击"上传图片"，从相册选择一张房间图片并确认。
+      - 等待上传完成后需要在刚刚上传的图片中涂抹一块区域，然后点击"继续"。
+      - 然后点击“描述您想要的家具xxxxxx”内容输入框，固定输入“把抹掉的区域替换为一个平板电脑”。
+      - 最后点击“立即更换”
+    expected: 点击"立即更换"后因账号无筑点跳转至订阅页。
+    automation_key: furniture_replace_room_photo_from_gallery
+    tags:
+      - smoke
+      - home
+      - furniture-replace
+      - gallery-upload
+      - subscription
+
+  - id: 6
+    title: 非会员完成清除物品创作流程后跳转订阅页
+    module: 首页
+    version: v1.0.1-1
+    precondition: 当前 Apple ID 账号为非会员且没有任何筑点；引导页已结束，首页可正常进入；模拟器/设备相册中已有可供选择的测试图片。
+    steps:
+      - 进入首页，点击"清除物品"功能卡片（若卡片在屏幕下方则先上滑）。
+      - 点击"上传图片"，从相册选择一张图片并“抹掉”一些区域。
+      - 等待上传完成后点击"一键清除"主按钮。
+    expected: 点击"一键清除"后因账号无筑点跳转至订阅页。
+    automation_key: item_clear_room_photo_from_gallery
+    tags:
+      - smoke
+      - home
+      - item-clear
+      - gallery-upload
+      - subscription
+
+  - id: 7
+    title: 灵感页直接点击第一个模板图片后发起创作并跳转订阅页
+    module: 灵感页
+    version: v1.0.1-1
+    precondition: 当前 Apple ID 账号为非会员且没有任何筑点；引导页已结束，首页可正常进入；灵感页有模板内容可显示。
+    steps:
+      - 进入首页，点击底部"灵感"Tab。
+      - 等待灵感模板内容加载完毕。
+      - 点击第一个模板图片。自动进入“ai变换风格”
+      - 然后在此时的“ai变换风格”页点击"继续"。
+      - 最后点击上传房间照片，从相册选择一张图。等上传完成后点击"开始风格转换"。
+    expected: 点击最后的"开始风格转换"后因账号无筑点跳转至订阅页。
+    automation_key: inspiration_first_template_create
+    tags:
+      - smoke
+      - inspiration
+      - template
+      - subscription
+
+  - id: 8
+    title: 灵感页切换厨房分类后点击第一个模板发起创作并跳转订阅页
+    module: 灵感页
+    version: v1.0.1-1
+    precondition: 当前 Apple ID 账号为非会员且没有任何筑点；引导页已结束，首页可正常进入；灵感页厨房分类下有模板内容可显示。
+    steps:
+      - 进入首页，点击底部"灵感"Tab。
+      - 点击"厨房"分类标签，等待厨房分类模板内容加载完毕。
+      - 点击第一个模板图片。自动进入“ai变换风格”
+      - 然后在此时的“ai变换风格”页点击"继续"。
+      - 最后点击上传房间照片，从相册选择一张图。等上传完成后点击"开始风格转换"。
+    expected: 点击创作按钮后因账号无筑点跳转至订阅页。
+    automation_key: inspiration_kitchen_category_first_template_create
+    tags:
+      - smoke
+      - inspiration
+      - template
+      - kitchen
+      - subscription
+
+  - id: 9
+    title: 室内设计创作提交前逐级返回首页链路正常
+    module: 首页
+    version: v1.0.1-1
+    precondition: 引导页已结束，首页可正常进入；模拟器/设备相册中已有可供选择的测试图片。
+    steps:
+      - 点击首页上方的室内设计。
+      - 点击“上传图片”。
+      - 选择“从相册中选择”。
+      - 从相册选择一张图片并确认。
+      - 回到业务页后点击“继续”。
+      - 选择装修风格，当前自动化固定选择“现代简约风”，如果不可见则选择第一个可用风格。
+      - 点击“继续”。
+      - 选择设计模式“保留结构”。
+      - 在点击“开始创作”之前，依次点击左上角“向左箭头”返回上一层。
+      - 持续点击左上角“向左箭头”，直到回到首页。
+    expected: 返回过程中页面不白屏、不闪退、不卡死；最终成功回到首页，且首页核心内容可正常显示。
+    automation_key: interior_design_back_to_home_before_subscription
+    tags:
+      - smoke
+      - home
+      - interior-design
+      - gallery-upload
+      - back-navigation
+
+  - id: 10
+    title: 变换风格创作提交前逐级返回首页链路正常
+    module: 首页
+    version: v1.0.1-1
+    precondition: 引导页已结束，首页可正常进入；模拟器/设备相册中已准备至少 2 张可选择的测试图片。
+    steps:
+      - 进入首页，点击“变换风格”功能卡片。
+      - 点击参考图上传区域，从相册选择一张参考风格图片。
+      - 参考图上传完成后点击“继续”。
+      - 点击房间图上传区域，从相册选择一张房间图片。
+      - 等待房间图片上传完成，并确认“开始风格转换”按钮已可点击。
+      - 在点击“开始风格转换”之前，依次点击左上角“向左箭头”返回上一层。
+      - 持续点击左上角“向左箭头”，直到回到首页。
+    expected: 返回过程中页面不白屏、不闪退、不卡死；最终成功回到首页，且首页核心内容可正常显示。
+    automation_key: style_transform_back_to_home_before_subscription
+    tags:
+      - smoke
+      - home
+      - style-transform
+      - gallery-upload
+      - back-navigation
+
+  - id: 11
+    title: 更换软装创作提交前逐级返回首页链路正常
+    module: 首页
+    version: v1.0.1-1
+    precondition: 引导页已结束，首页可正常进入；模拟器/设备相册中已有可供选择的测试图片。
+    steps:
+      - 进入首页，点击“更换软装”功能卡片。
+      - 点击“上传图片”，从相册选择一张房间图片并确认。
+      - 等待上传完成后，在刚刚上传的图片中涂抹一块区域。
+      - 点击“继续”。
+      - 点击“描述您想要的家具xxxxxx”内容输入框，固定输入“把抹掉的区域替换为一个平板电脑”。
+      - 在点击“立即更换”之前，依次点击左上角“向左箭头”返回上一层。
+      - 持续点击左上角“向左箭头”，直到回到首页。
+    expected: 返回过程中页面不白屏、不闪退、不卡死；最终成功回到首页，且首页核心内容可正常显示。
+    automation_key: furniture_replace_back_to_home_before_subscription
+    tags:
+      - smoke
+      - home
+      - furniture-replace
+      - gallery-upload
+      - back-navigation
+
+  - id: 12
+    title: 清除物品创作提交前逐级返回首页链路正常
+    module: 首页
+    version: v1.0.1-1
+    precondition: 引导页已结束，首页可正常进入；模拟器/设备相册中已有可供选择的测试图片。
+    steps:
+      - 进入首页，点击“清除物品”功能卡片（若卡片在屏幕下方则先上滑）。
+      - 点击“上传图片”，从相册选择一张图片并确认。
+      - 等待上传完成后进入涂抹区域，并在图片中涂抹一块区域。
+      - 确认“一键清除”按钮已可点击。
+      - 在点击“一键清除”之前，依次点击左上角“向左箭头”返回上一层。
+      - 持续点击左上角“向左箭头”，直到回到首页。
+    expected: 返回过程中页面不白屏、不闪退、不卡死；最终成功回到首页，且首页核心内容可正常显示。
+    automation_key: item_clear_back_to_home_before_subscription
+    tags:
+      - smoke
+      - home
+      - item-clear
+      - gallery-upload
+      - back-navigation
+
+  - id: 13
+    title: 灵感页第一个模板创作提交前逐级返回首页链路正常
+    module: 灵感页
+    version: v1.0.1-1
+    precondition: 引导页已结束，首页可正常进入；灵感页有模板内容可显示；模拟器/设备相册中已有可供选择的测试图片。
+    steps:
+      - 进入首页，点击底部“灵感”Tab。
+      - 等待灵感模板内容加载完毕。
+      - 点击第一个模板图片，自动进入“ai变换风格”。
+      - 在“ai变换风格”页点击“继续”。
+      - 点击上传房间照片，从相册选择一张图。
+      - 等待房间图片上传完成，并确认“开始风格转换”按钮已可点击。
+      - 在点击“开始风格转换”之前，依次点击左上角“向左箭头”返回上一层。
+      - 持续点击左上角“向左箭头”，直到回到首页。
+    expected: 返回过程中页面不白屏、不闪退、不卡死；最终成功回到首页，且首页核心内容可正常显示。
+    automation_key: inspiration_first_template_back_to_home_before_subscription
+    tags:
+      - smoke
+      - inspiration
+      - template
+      - gallery-upload
+      - back-navigation
+
+  - id: 14
+    title: 灵感页厨房分类模板创作提交前逐级返回首页链路正常
+    module: 灵感页
+    version: v1.0.1-1
+    precondition: 引导页已结束，首页可正常进入；灵感页厨房分类下有模板内容可显示；模拟器/设备相册中已有可供选择的测试图片。
+    steps:
+      - 进入首页，点击底部“灵感”Tab。
+      - 点击“厨房”分类标签，等待厨房分类模板内容加载完毕。
+      - 点击第一个模板图片，自动进入“ai变换风格”。
+      - 在“ai变换风格”页点击“继续”。
+      - 点击上传房间照片，从相册选择一张图。
+      - 等待房间图片上传完成，并确认“开始风格转换”按钮已可点击。
+      - 在点击“开始风格转换”之前，依次点击左上角“向左箭头”返回上一层。
+      - 持续点击左上角“向左箭头”，直到回到首页。
+    expected: 返回过程中页面不白屏、不闪退、不卡死；最终成功回到首页，且首页核心内容可正常显示。
+    automation_key: inspiration_kitchen_template_back_to_home_before_subscription
+    tags:
+      - smoke
+      - inspiration
+      - template
+      - kitchen
+      - gallery-upload
+      - back-navigation
+
+  - id: 15
+    title: 多个首页创作入口上传图片后点击右上角退出均可返回首页
+    module: 首页
+    version: v1.0.1-1
+    precondition: 引导页已结束，首页可正常进入；模拟器/设备相册中已有可供选择的测试图片；本用例只覆盖首页四个创作入口，不覆盖灵感页模板入口。
+    steps:
+      - 进入首页，点击首页上方的室内设计。
+      - 点击“上传图片”。
+      - 选择“从相册中选择”。
+      - 从相册选择一张图片并确认。
+      - 等待室内设计房间图片上传成功，并确认页面可继续下一步。
+      - 不点击“继续”，点击页面右上角的“退出”按钮。
+      - 确认成功返回首页，且首页核心内容可正常显示。
+      - 在首页点击“变换风格”功能卡片。
+      - 点击参考图上传区域。
+      - 选择“从相册中选择”。
+      - 从相册选择一张图片并确认。
+      - 等待参考图上传成功，并确认页面可继续下一步。
+      - 不点击“继续”，点击页面右上角的“退出”按钮。
+      - 确认成功返回首页，且首页核心内容可正常显示。
+      - 在首页点击“更换软装”功能卡片。
+      - 点击“上传图片”。
+      - 选择“从相册中选择”。
+      - 从相册选择一张图片并确认。
+      - 等待更换软装图片上传成功，并确认页面可继续下一步。
+      - 不点击“继续”，点击页面右上角的“退出”按钮。
+      - 确认成功返回首页，且首页核心内容可正常显示。
+      - 在首页点击“清除物品”功能卡片（若卡片在屏幕下方则先上滑）。
+      - 点击“上传图片”。
+      - 选择“从相册中选择”。
+      - 从相册选择一张图片并确认。
+      - 等待清除物品图片上传成功，并确认页面可继续下一步。
+      - 不点击“开始创作”或“一键清除”，点击页面右上角的“退出”按钮。
+      - 确认最终成功返回首页，且首页核心内容可正常显示。
+    expected: 室内设计、变换风格、更换软装、清除物品四个首页创作入口在上传图片后点击右上角“退出”均能正常返回首页；过程中页面不白屏、不闪退、不卡死，最终停留在首页。
+    automation_key: home_creation_entries_exit_to_home_after_upload
+    tags:
+      - smoke
+      - home
+      - interior-design
+      - style-transform
+      - furniture-replace
+      - item-clear
+      - gallery-upload
+      - exit-navigation

@@ -1,0 +1,86 @@
+2026-05-23 17:22:10,822 | INFO | TestExecutor | Run test case 14 | 灵感页厨房分类模板创作提交前逐级返回首页链路正常
+2026-05-23 17:22:10,838 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:22:10,838 | INFO | AgreementDialog | Wait visible: 协议同意按钮
+2026-05-23 17:22:16,174 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:22:18,650 | INFO | MainTabPage | Wait visible: 首页 Tab 文本
+2026-05-23 17:22:20,954 | INFO | OnboardingPage | Wait visible: 引导页跳过按钮
+2026-05-23 17:22:21,338 | INFO | OnboardingPage | Tap: 引导页跳过按钮
+2026-05-23 17:22:21,339 | INFO | OnboardingPage | Wait clickable: 引导页跳过按钮
+2026-05-23 17:22:22,952 | INFO | OnboardingPage | Wait gone: 引导页跳过按钮
+2026-05-23 17:22:23,271 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:22:23,627 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:22:24,148 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:22:25,938 | INFO | MainTabPage | Tap: 首页 Tab
+2026-05-23 17:22:25,938 | INFO | MainTabPage | Wait clickable: 首页 Tab
+2026-05-23 17:22:27,270 | INFO | StartupOverlayPage | Wait visible: 新人好礼立即体验按钮
+2026-05-23 17:22:30,623 | INFO | StartupOverlayPage | Wait visible: 新人好礼标题
+2026-05-23 17:22:34,106 | INFO | StartupOverlayPage | Wait visible: 首周特惠暂时不了按钮
+2026-05-23 17:22:37,189 | INFO | SubscriptionPage | Wait visible: 订阅页订阅/购买按钮
+2026-05-23 17:22:40,722 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:22:41,070 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:22:41,284 | INFO | HomePage | Wait visible: 首页功能卡片-变换风格
+2026-05-23 17:22:41,487 | INFO | HomePage | Wait visible: 首页功能卡片-更换软装
+2026-05-23 17:22:41,680 | INFO | MainTabPage | Wait visible: 灵感 Tab
+2026-05-23 17:22:41,851 | INFO | MainTabPage | Tap: 灵感 Tab
+2026-05-23 17:22:41,851 | INFO | MainTabPage | Wait clickable: 灵感 Tab
+2026-05-23 17:22:42,736 | INFO | InspirationPage | Wait visible: 灵感页标题
+2026-05-23 17:22:43,178 | INFO | InspirationPage | Wait visible: 灵感页厨房分类
+2026-05-23 17:22:46,562 | INFO | InspirationPage | Tap: 灵感页厨房分类文案
+2026-05-23 17:22:46,563 | INFO | InspirationPage | Wait clickable: 灵感页厨房分类文案
+2026-05-23 17:22:47,152 | INFO | InspirationPage | Wait present: 灵感模板卡片
+2026-05-23 17:22:49,048 | INFO | InspirationTemplatePage | Wait visible: 灵感模板详情页标题
+2026-05-23 17:22:54,251 | INFO | StyleTransformPage | Tap: 变换风格页继续按钮
+2026-05-23 17:22:54,251 | INFO | StyleTransformPage | Wait clickable: 变换风格页继续按钮
+2026-05-23 17:22:54,890 | INFO | StyleTransformPage | Tap: 变换风格页房间图上传区
+2026-05-23 17:22:54,890 | INFO | StyleTransformPage | Wait clickable: 变换风格页房间图上传区
+2026-05-23 17:22:55,507 | INFO | UploadActionSheet | Wait visible: 上传弹窗相册按钮
+2026-05-23 17:22:58,823 | INFO | UploadActionSheet | Wait visible: 上传弹窗相册文案
+2026-05-23 17:22:58,950 | INFO | UploadActionSheet | Tap element by rect: 上传弹窗相册文案 at 0.50, 0.50 -> (196, 714)
+2026-05-23 17:22:59,920 | INFO | IOSPhotoPickerPage | Wait visible: 相册权限系统弹窗
+2026-05-23 17:23:01,007 | INFO | IOSPhotoPickerPage | Wait visible: 最近项目相簿
+2026-05-23 17:23:03,535 | INFO | IOSPhotoPickerPage | Wait visible: 最近项目相簿
+2026-05-23 17:23:05,936 | INFO | IOSPhotoPickerPage | Wait visible: 所有照片相簿
+2026-05-23 17:23:08,188 | INFO | IOSPhotoPickerPage | Wait visible: 全部照片相簿
+2026-05-23 17:23:10,572 | INFO | IOSPhotoPickerPage | Wait visible: Recents album
+2026-05-23 17:23:13,208 | INFO | IOSPhotoPickerPage | Wait visible: Recents album
+2026-05-23 17:23:15,889 | INFO | IOSPhotoPickerPage | Wait visible: All Photos album
+2026-05-23 17:23:22,026 | INFO | IOSPhotoPickerPage | Photo picker element counts — Cell:0 Button:14 Image:30
+2026-05-23 17:23:22,028 | INFO | IOSPhotoPickerPage | Wait visible: 系统相册第一个可选单元格
+2026-05-23 17:23:32,514 | INFO | IOSPhotoPickerPage | Wait visible: 系统相册第一张可见图片
+2026-05-23 17:23:34,347 | INFO | IOSPhotoPickerPage | Tap element by rect: 系统相册第一张可见图片 at 0.50, 0.50 -> (64, 189)
+2026-05-23 17:23:35,154 | INFO | IOSPhotoPickerPage | Wait visible: 相册完成按钮
+2026-05-23 17:23:36,273 | INFO | IOSPhotoPickerPage | Wait visible: 相册完成按钮
+2026-05-23 17:23:37,475 | INFO | IOSPhotoPickerPage | Wait visible: 相册添加按钮
+2026-05-23 17:23:38,651 | INFO | IOSPhotoPickerPage | Wait visible: 相册添加按钮
+2026-05-23 17:23:39,787 | INFO | IOSPhotoPickerPage | Wait visible: 相册选取按钮
+2026-05-23 17:23:40,951 | INFO | IOSPhotoPickerPage | Wait visible: 相册选取按钮
+2026-05-23 17:23:42,180 | INFO | IOSPhotoPickerPage | Wait visible: 使用照片按钮
+2026-05-23 17:23:43,317 | INFO | IOSPhotoPickerPage | Wait visible: 使用照片按钮
+2026-05-23 17:23:44,480 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Done button
+2026-05-23 17:23:45,685 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Done button
+2026-05-23 17:23:46,848 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Add button
+2026-05-23 17:23:48,521 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Add button
+2026-05-23 17:23:50,051 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Choose button
+2026-05-23 17:23:51,330 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Choose button
+2026-05-23 17:23:52,717 | INFO | IOSPhotoPickerPage | Wait visible: Use Photo button
+2026-05-23 17:23:53,929 | INFO | IOSPhotoPickerPage | Wait visible: Use Photo button
+2026-05-23 17:23:55,129 | INFO | StyleTransformPage | Wait present: 变换风格页房间图预览
+2026-05-23 17:24:25,338 | INFO | StyleTransformPage | Wait visible: 变换风格步骤2房间图上传完成标识
+2026-05-23 17:24:25,584 | INFO | StyleTransformPage | Wait gone: 变换风格页房间图上传中
+2026-05-23 17:24:25,664 | INFO | StyleTransformPage | Wait clickable: 变换风格页继续按钮
+2026-05-23 17:24:25,855 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:24:28,154 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:24:30,829 | INFO | HomePage | Wait visible: 自定义返回按钮
+2026-05-23 17:24:31,200 | INFO | HomePage | Tap element by rect: 自定义返回按钮 at 0.50, 0.50 -> (32, 87)
+2026-05-23 17:24:31,717 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:24:33,782 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:24:36,028 | INFO | HomePage | Wait visible: 自定义返回按钮
+2026-05-23 17:24:36,193 | INFO | HomePage | Tap element by rect: 自定义返回按钮 at 0.50, 0.50 -> (32, 87)
+2026-05-23 17:24:36,615 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:24:38,676 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:24:38,978 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:24:39,165 | INFO | MainTabPage | Tap: 首页 Tab
+2026-05-23 17:24:39,166 | INFO | MainTabPage | Wait clickable: 首页 Tab
+2026-05-23 17:24:39,841 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:24:40,129 | INFO | HomePage | Wait visible: 首页功能卡片-变换风格
+2026-05-23 17:24:40,286 | INFO | HomePage | Wait visible: 首页功能卡片-更换软装

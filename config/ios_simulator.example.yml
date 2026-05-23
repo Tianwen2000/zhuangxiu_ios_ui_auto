@@ -1,0 +1,36 @@
+# Appium 服务地址；本机默认就是 4723 端口。
+appium_server: http://127.0.0.1:4723
+
+device:
+  # 固定 iOS 平台。
+  platform_name: iOS
+  # iOS UI 自动化必须用 XCUITest。
+  automation_name: XCUITest
+  # 模拟器名称，要和 Xcode 里的设备名大致一致。
+  device_name: iPhone 15
+  # 模拟器系统版本；如果本机版本不同，可以改成实际版本。
+  platform_version: "17.2"
+  # 模拟器通常可以留空，Appium 会找当前可用设备。
+  udid: ""
+  # 模拟器包路径；用于安装或启动本地构建出来的 App。
+  app_path: ../furnish/build/ios/iphonesimulator/Runner.app
+  # App 的 bundle id；用于启动、重启和权限相关操作。
+  bundle_id: com.qb.zhuangxiu
+  # true 表示不清空 App 数据，适合保留登录/引导状态。
+  no_reset: true
+  # false 表示不卸载重装 App。
+  full_reset: false
+  # Appium 命令空闲超时时间，单位秒；跑长用例时别太短。
+  new_command_timeout: 240
+  # 是否自动接受系统弹窗；这里关掉，避免误点业务弹窗。
+  auto_accept_alerts: false
+  # 每次创建 session 时强制拉起 App。
+  force_app_launch: true
+  # session 结束时是否关闭 App。
+  should_terminate_app: true
+  # WDA 本地端口；多设备并行时每台要不同。
+  wdaLocalPort: 8100
+
+runtime:
+  # 元素默认等待时间，单位秒。
+  explicit_wait_seconds: 20

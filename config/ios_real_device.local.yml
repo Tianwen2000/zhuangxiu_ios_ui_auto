@@ -1,0 +1,42 @@
+# Appium 服务地址；本地启动 Appium 后默认就是 4723。
+appium_server: http://127.0.0.1:4723
+
+device:
+  # 固定 iOS 平台。
+  platform_name: iOS
+  # iOS 真机自动化必须用 XCUITest。
+  automation_name: XCUITest
+  # 你的真机名称，主要方便日志识别。
+  device_name: iPhone-D4FL79LDV4
+  # 你的真机系统版本。
+  platform_version: "26.4.2"
+  # 你的真机唯一设备号。
+  udid: 00008120-00027DA61E12601E
+  # 真机使用已安装 App，所以这里留空。
+  app_path: ""
+  # 被测 App 的 bundle id。
+  bundle_id: com.qb.zhuangxiu
+  # true 表示不清空 App 数据，保留登录/权限等状态。
+  no_reset: true
+  # false 表示不卸载重装 App。
+  full_reset: false
+  # Appium 命令空闲超时时间，单位秒。
+  new_command_timeout: 240
+  # 不自动点系统弹窗，避免误点业务弹窗。
+  auto_accept_alerts: false
+  # 创建 session 时强制拉起 App。
+  force_app_launch: true
+  # session 结束时是否关闭 App。
+  should_terminate_app: true
+  # false 表示复用已装好的 WDA，真机跑起来更快。
+  useNewWDA: false
+  # 你的 Apple Developer Team ID，用于 WDA 签名。
+  xcodeOrgId: FDYA8VRMV5
+  # Xcode 签名类型，一般保持 Apple Development。
+  xcodeSigningId: Apple Development
+  # WDA 本地端口；多设备并行时每台要不同。
+  wdaLocalPort: 8110
+
+runtime:
+  # 元素默认等待时间，单位秒。
+  explicit_wait_seconds: 20

@@ -1,0 +1,28 @@
+2026-05-23 16:51:24,086 | INFO | TestExecutor | Run test case 1 | 引导页连续点击继续后进入首页
+2026-05-23 16:52:03,160 | INFO | TestExecutor | Run test case 2 | 引导页点击跳过后直接进入首页
+2026-05-23 16:52:37,314 | INFO | TestExecutor | Run test case 3 | 非会员且无筑点账号完成室内设计创作流程后跳转订阅页
+2026-05-23 16:52:37,341 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 16:54:56,654 | INFO | TestExecutor | Run test case 4 | 非会员完成变换风格创作流程后跳转订阅页
+2026-05-23 16:54:56,663 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 16:58:11,834 | INFO | TestExecutor | Run test case 5 | 非会员完成更换软装创作流程后跳转订阅页
+2026-05-23 16:58:11,842 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:00:12,589 | INFO | TestExecutor | Run test case 6 | 非会员完成清除物品创作流程后跳转订阅页
+2026-05-23 17:00:12,596 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:01:55,923 | INFO | TestExecutor | Run test case 7 | 灵感页直接点击第一个模板图片后发起创作并跳转订阅页
+2026-05-23 17:01:55,929 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:04:15,089 | INFO | TestExecutor | Run test case 8 | 灵感页切换厨房分类后点击第一个模板发起创作并跳转订阅页
+2026-05-23 17:04:15,096 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:06:43,308 | INFO | TestExecutor | Run test case 9 | 室内设计创作提交前逐级返回首页链路正常
+2026-05-23 17:06:43,313 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:09:16,964 | INFO | TestExecutor | Run test case 10 | 变换风格创作提交前逐级返回首页链路正常
+2026-05-23 17:09:16,972 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:12:27,914 | INFO | TestExecutor | Run test case 11 | 更换软装创作提交前逐级返回首页链路正常
+2026-05-23 17:12:27,923 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:14:47,943 | INFO | TestExecutor | Run test case 12 | 清除物品创作提交前逐级返回首页链路正常
+2026-05-23 17:14:47,950 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:18:20,100 | INFO | TestExecutor | Run test case 13 | 灵感页第一个模板创作提交前逐级返回首页链路正常
+2026-05-23 17:18:20,147 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:22:10,822 | INFO | TestExecutor | Run test case 14 | 灵感页厨房分类模板创作提交前逐级返回首页链路正常
+2026-05-23 17:22:10,838 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:24:44,162 | INFO | TestExecutor | Run test case 15 | 多个首页创作入口上传图片后点击右上角退出均可返回首页
+2026-05-23 17:24:44,180 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions

@@ -1,0 +1,42 @@
+# Appium 服务地址；真机和模拟器默认都连本机 4723。
+appium_server: http://127.0.0.1:4723
+
+device:
+  # 固定 iOS 平台。
+  platform_name: iOS
+  # iOS 真机自动化必须用 XCUITest。
+  automation_name: XCUITest
+  # 真机名称，方便日志识别；真正区分设备主要靠 udid。
+  device_name: Kevin's iPhone
+  # 真机系统版本，按实际手机版本填写。
+  platform_version: "17.0"
+  # 真机唯一设备号，必须替换成自己的。
+  udid: REPLACE_WITH_REAL_DEVICE_UDID
+  # 真机通常用已安装 App，所以这里留空。
+  app_path: ""
+  # 线上包或测试包的 bundle id；用于启动 App。
+  bundle_id: com.qb.zhuangxiu
+  # true 表示不清空 App 数据，适合保留登录/权限状态。
+  no_reset: true
+  # false 表示不卸载重装 App。
+  full_reset: false
+  # Appium 命令空闲超时时间，单位秒；跑长用例时别太短。
+  new_command_timeout: 240
+  # 是否自动接受系统弹窗；这里关掉，避免误点业务弹窗。
+  auto_accept_alerts: false
+  # 创建 session 时强制拉起 App。
+  force_app_launch: true
+  # session 结束时是否关闭 App。
+  should_terminate_app: true
+  # false 表示复用已装好的 WDA，真机跑起来更快。
+  useNewWDA: false
+  # Apple Developer Team ID；用于给 WebDriverAgent 签名。
+  xcodeOrgId: "3RKK9X35DG"
+  # Xcode 签名类型，一般保持 Apple Development。
+  xcodeSigningId: Apple Development
+  # WDA 本地端口；多台真机并行时每台要不同。
+  wdaLocalPort: 8110
+
+runtime:
+  # 元素默认等待时间，单位秒。
+  explicit_wait_seconds: 20

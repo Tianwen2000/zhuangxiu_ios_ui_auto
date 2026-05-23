@@ -1,0 +1,6 @@
+#!/Users/a123/PycharmProjects/Virtualenv_project/yueling_project/tests/ui_auto/zhuangxiu_ui_aotu/.venv/bin/python3.12
+import sys
+from websocket._wsdump import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())

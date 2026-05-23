@@ -1,0 +1,33 @@
+2026-05-23 16:51:24,086 | INFO | TestExecutor | Run test case 1 | 引导页连续点击继续后进入首页
+2026-05-23 16:51:24,088 | INFO | AgreementDialog | Wait visible: 协议同意按钮
+2026-05-23 16:51:29,441 | INFO | OnboardingPage | Wait visible: 引导页标题
+2026-05-23 16:51:29,622 | INFO | OnboardingPage | Wait visible: 引导页继续按钮
+2026-05-23 16:51:29,793 | INFO | OnboardingPage | Tap: 引导页继续按钮
+2026-05-23 16:51:29,793 | INFO | OnboardingPage | Wait clickable: 引导页继续按钮
+2026-05-23 16:51:30,800 | INFO | OnboardingPage | Wait visible: 引导页继续按钮
+2026-05-23 16:51:31,044 | INFO | OnboardingPage | Tap: 引导页继续按钮
+2026-05-23 16:51:31,044 | INFO | OnboardingPage | Wait clickable: 引导页继续按钮
+2026-05-23 16:51:31,759 | INFO | OnboardingPage | Wait visible: 引导页继续按钮
+2026-05-23 16:51:32,001 | INFO | OnboardingPage | Tap: 引导页继续按钮
+2026-05-23 16:51:32,001 | INFO | OnboardingPage | Wait clickable: 引导页继续按钮
+2026-05-23 16:51:32,624 | INFO | OnboardingPage | Wait visible: 引导页继续按钮
+2026-05-23 16:51:32,867 | INFO | OnboardingPage | Tap: 引导页继续按钮
+2026-05-23 16:51:32,868 | INFO | OnboardingPage | Wait clickable: 引导页继续按钮
+2026-05-23 16:51:33,481 | INFO | OnboardingPage | Wait visible: 引导页继续按钮
+2026-05-23 16:51:33,683 | INFO | OnboardingPage | Tap: 引导页继续按钮
+2026-05-23 16:51:33,683 | INFO | OnboardingPage | Wait clickable: 引导页继续按钮
+2026-05-23 16:51:34,174 | INFO | StartupOverlayPage | Wait visible: 引导订阅关闭按钮
+2026-05-23 16:51:37,213 | INFO | AgreementDialog | Wait visible: 协议同意按钮
+2026-05-23 16:51:42,568 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 16:51:42,744 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 16:51:42,975 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 16:51:43,170 | INFO | MainTabPage | Tap: 首页 Tab
+2026-05-23 16:51:43,170 | INFO | MainTabPage | Wait clickable: 首页 Tab
+2026-05-23 16:51:43,861 | INFO | StartupOverlayPage | Wait visible: 新人好礼立即体验按钮
+2026-05-23 16:51:46,867 | INFO | StartupOverlayPage | Wait visible: 新人好礼标题
+2026-05-23 16:51:49,919 | INFO | StartupOverlayPage | Wait visible: 首周特惠暂时不了按钮
+2026-05-23 16:51:53,251 | INFO | SubscriptionPage | Wait visible: 订阅页订阅/购买按钮
+2026-05-23 16:51:57,033 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 16:51:57,308 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 16:51:57,944 | INFO | HomePage | Wait visible: 首页功能卡片-变换风格
+2026-05-23 16:51:58,171 | INFO | HomePage | Wait visible: 首页功能卡片-更换软装

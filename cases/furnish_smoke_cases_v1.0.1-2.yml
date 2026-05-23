@@ -1,0 +1,121 @@
+suite_name: furnish_smoke_v1.0.1-2
+cases:
+  - id: 1
+    title: 有筑点账号完成室内设计创作流程后跳转创作中页面
+    module: 首页
+    version: v1.0.1-2
+    precondition: 当前 Apple ID 账号用筑点支持创作；引导页已结束，首页可正常进入，并且模拟器/设备相册中已准备可选择的测试图片。
+    steps:
+      - 点击首页上方的室内设计。
+      - 点击"上传图片"。
+      - 选择"从相册中选择"。
+      - 从相册选择一张图片并确认。
+      - 回到业务页后点击"继续"。
+      - 选择装修风格，当前自动化固定选择"现代简约风"，如果不可见则选择第一个可用风格。
+      - 点击"继续"。
+      - 选择设计模式"保留结构"。
+      - 点击"开始创作"。
+    expected: 点击"开始创作"后跳转创作中页面。
+    automation_key: interior_design_room_photo_to_generating
+    tags:
+      - smoke
+      - home
+      - interior-design
+      - gallery-upload
+      - generating
+
+  - id: 2
+    title: 有筑点账号完成变换风格创作流程后跳转创作中页面
+    module: 首页
+    version: v1.0.1-2
+    precondition: 当前 Apple ID 账号用筑点支持创作；引导页已结束，首页可正常进入；模拟器/设备相册中已准备至少 2 张可选择的测试图片。
+    steps:
+      - 进入首页，点击"变换风格"功能卡片。
+      - 点击参考图上传区域，从相册选择一张参考风格图片然后点击"继续"。
+      - 点击房间图上传区域，从相册选择一张图。
+      - 等待房间图片上传完成后，点击"开始风格转换"。
+    expected: 点击"开始风格转换"后跳转创作中页面。
+    automation_key: style_transform_room_photo_to_generating
+    tags:
+      - smoke
+      - home
+      - style-transform
+      - gallery-upload
+      - generating
+
+  - id: 3
+    title: 有筑点账号完成更换软装创作流程后跳转创作中页面
+    module: 首页
+    version: v1.0.1-2
+    precondition: 当前 Apple ID 账号用筑点支持创作；引导页已结束，首页可正常进入；模拟器/设备相册中已有可供选择的测试图片。
+    steps:
+      - 进入首页，点击"更换软装"功能卡片。
+      - 点击"上传图片"，从相册选择一张房间图片并确认。
+      - 等待上传完成后需要在刚刚上传的图片中涂抹一块区域，然后点击"继续"。
+      - 然后点击"描述您想要的家具xxxxxx"内容输入框，固定输入"把抹掉的区域替换为一个平板电脑"。
+      - 最后点击"立即更换"。
+    expected: 点击"立即更换"后跳转创作中页面。
+    automation_key: furniture_replace_room_photo_to_generating
+    tags:
+      - smoke
+      - home
+      - furniture-replace
+      - gallery-upload
+      - generating
+
+  - id: 4
+    title: 有筑点账号完成清除物品创作流程后跳转创作中页面
+    module: 首页
+    version: v1.0.1-2
+    precondition: 当前 Apple ID 账号用筑点支持创作；引导页已结束，首页可正常进入；模拟器/设备相册中已有可供选择的测试图片。
+    steps:
+      - 进入首页，点击"清除物品"功能卡片（若卡片在屏幕下方则先上滑）。
+      - 点击"上传图片"，从相册选择一张图片并"抹掉"一些区域。
+      - 等待上传完成后点击"一键清除"主按钮。
+    expected: 点击"一键清除"后跳转创作中页面。
+    automation_key: item_clear_room_photo_to_generating
+    tags:
+      - smoke
+      - home
+      - item-clear
+      - gallery-upload
+      - generating
+
+  - id: 5
+    title: 有筑点账号从灵感页第一个模板发起创作后跳转创作中页面
+    module: 灵感页
+    version: v1.0.1-2
+    precondition: 当前 Apple ID 账号用筑点支持创作；引导页已结束，首页可正常进入；灵感页有模板内容可显示。
+    steps:
+      - 进入首页，点击底部"灵感"Tab。
+      - 等待灵感模板内容加载完毕。
+      - 点击第一个模板图片。自动进入"ai变换风格"。
+      - 然后在此时的"ai变换风格"页点击"继续"。
+      - 最后点击上传房间照片，从相册选择一张图。等上传完成后点击"开始风格转换"。
+    expected: 点击"开始风格转换"后跳转创作中页面。
+    automation_key: inspiration_first_template_to_generating
+    tags:
+      - smoke
+      - inspiration
+      - template
+      - generating
+
+  - id: 6
+    title: 有筑点账号从灵感页厨房分类第一个模板发起创作后跳转创作中页面
+    module: 灵感页
+    version: v1.0.1-2
+    precondition: 当前 Apple ID 账号用筑点支持创作；引导页已结束，首页可正常进入；灵感页厨房分类下有模板内容可显示。
+    steps:
+      - 进入首页，点击底部"灵感"Tab。
+      - 点击"厨房"分类标签，等待厨房分类模板内容加载完毕。
+      - 点击第一个模板图片。自动进入"ai变换风格"。
+      - 然后在此时的"ai变换风格"页点击"继续"。
+      - 最后点击上传房间照片，从相册选择一张图。等上传完成后点击"开始风格转换"。
+    expected: 点击"开始风格转换"后跳转创作中页面。
+    automation_key: inspiration_kitchen_category_to_generating
+    tags:
+      - smoke
+      - inspiration
+      - template
+      - kitchen
+      - generating

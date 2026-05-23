@@ -1,0 +1,102 @@
+2026-05-23 17:06:43,308 | INFO | TestExecutor | Run test case 9 | 室内设计创作提交前逐级返回首页链路正常
+2026-05-23 17:06:43,313 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 17:06:43,313 | INFO | AgreementDialog | Wait visible: 协议同意按钮
+2026-05-23 17:06:48,365 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:06:50,567 | INFO | MainTabPage | Wait visible: 首页 Tab 文本
+2026-05-23 17:06:52,805 | INFO | OnboardingPage | Wait visible: 引导页跳过按钮
+2026-05-23 17:06:52,901 | INFO | OnboardingPage | Tap: 引导页跳过按钮
+2026-05-23 17:06:52,901 | INFO | OnboardingPage | Wait clickable: 引导页跳过按钮
+2026-05-23 17:06:53,446 | INFO | OnboardingPage | Wait gone: 引导页跳过按钮
+2026-05-23 17:06:53,933 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:06:54,444 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:06:54,633 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:06:55,130 | INFO | MainTabPage | Tap: 首页 Tab
+2026-05-23 17:06:55,130 | INFO | MainTabPage | Wait clickable: 首页 Tab
+2026-05-23 17:06:56,307 | INFO | StartupOverlayPage | Wait visible: 新人好礼立即体验按钮
+2026-05-23 17:06:59,593 | INFO | StartupOverlayPage | Wait visible: 新人好礼标题
+2026-05-23 17:07:03,013 | INFO | StartupOverlayPage | Wait visible: 首周特惠暂时不了按钮
+2026-05-23 17:07:06,363 | INFO | SubscriptionPage | Wait visible: 订阅页订阅/购买按钮
+2026-05-23 17:07:09,645 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:07:09,889 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:07:10,092 | INFO | HomePage | Wait visible: 首页功能卡片-变换风格
+2026-05-23 17:07:10,256 | INFO | HomePage | Wait visible: 首页功能卡片-更换软装
+2026-05-23 17:07:10,522 | INFO | HomePage | Wait visible: 首页当前 Banner 卡片
+2026-05-23 17:07:10,713 | INFO | HomePage | Tap screen at percent: 0.50, 0.14 -> (196, 119)
+2026-05-23 17:07:11,414 | INFO | InteriorDesignPage | Wait visible: 室内设计页标题
+2026-05-23 17:07:11,897 | INFO | InteriorDesignPage | Wait visible: 室内设计页当前房型
+2026-05-23 17:07:12,174 | INFO | InteriorDesignPage | Tap: 室内设计页上传区域
+2026-05-23 17:07:12,175 | INFO | InteriorDesignPage | Wait clickable: 室内设计页上传区域
+2026-05-23 17:07:12,861 | INFO | UploadActionSheet | Wait visible: 上传弹窗相册按钮
+2026-05-23 17:07:16,154 | INFO | UploadActionSheet | Wait visible: 上传弹窗相册文案
+2026-05-23 17:07:16,319 | INFO | UploadActionSheet | Tap element by rect: 上传弹窗相册文案 at 0.50, 0.50 -> (196, 714)
+2026-05-23 17:07:17,040 | INFO | IOSPhotoPickerPage | Wait visible: 相册权限系统弹窗
+2026-05-23 17:07:18,159 | INFO | IOSPhotoPickerPage | Wait visible: 最近项目相簿
+2026-05-23 17:07:20,721 | INFO | IOSPhotoPickerPage | Wait visible: 最近项目相簿
+2026-05-23 17:07:23,086 | INFO | IOSPhotoPickerPage | Wait visible: 所有照片相簿
+2026-05-23 17:07:25,685 | INFO | IOSPhotoPickerPage | Wait visible: 全部照片相簿
+2026-05-23 17:07:27,748 | INFO | IOSPhotoPickerPage | Wait visible: Recents album
+2026-05-23 17:07:30,078 | INFO | IOSPhotoPickerPage | Wait visible: Recents album
+2026-05-23 17:07:32,542 | INFO | IOSPhotoPickerPage | Wait visible: All Photos album
+2026-05-23 17:07:37,842 | INFO | IOSPhotoPickerPage | Photo picker element counts — Cell:0 Button:12 Image:28
+2026-05-23 17:07:37,843 | INFO | IOSPhotoPickerPage | Wait visible: 系统相册第一个可选单元格
+2026-05-23 17:07:48,146 | INFO | IOSPhotoPickerPage | Wait visible: 系统相册第一张可见图片
+2026-05-23 17:07:49,460 | INFO | IOSPhotoPickerPage | Tap element by rect: 系统相册第一张可见图片 at 0.50, 0.50 -> (64, 189)
+2026-05-23 17:07:50,705 | INFO | IOSPhotoPickerPage | Wait visible: 相册完成按钮
+2026-05-23 17:07:51,861 | INFO | IOSPhotoPickerPage | Wait visible: 相册完成按钮
+2026-05-23 17:07:53,123 | INFO | IOSPhotoPickerPage | Wait visible: 相册添加按钮
+2026-05-23 17:07:54,285 | INFO | IOSPhotoPickerPage | Wait visible: 相册添加按钮
+2026-05-23 17:07:55,669 | INFO | IOSPhotoPickerPage | Wait visible: 相册选取按钮
+2026-05-23 17:07:57,011 | INFO | IOSPhotoPickerPage | Wait visible: 相册选取按钮
+2026-05-23 17:07:58,273 | INFO | IOSPhotoPickerPage | Wait visible: 使用照片按钮
+2026-05-23 17:07:59,438 | INFO | IOSPhotoPickerPage | Wait visible: 使用照片按钮
+2026-05-23 17:08:00,624 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Done button
+2026-05-23 17:08:01,855 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Done button
+2026-05-23 17:08:03,124 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Add button
+2026-05-23 17:08:04,442 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Add button
+2026-05-23 17:08:05,663 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Choose button
+2026-05-23 17:08:06,887 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Choose button
+2026-05-23 17:08:08,289 | INFO | IOSPhotoPickerPage | Wait visible: Use Photo button
+2026-05-23 17:08:09,473 | INFO | IOSPhotoPickerPage | Wait visible: Use Photo button
+2026-05-23 17:08:10,638 | INFO | InteriorDesignPage | Wait gone: 室内设计页房间图上传中
+2026-05-23 17:08:10,684 | INFO | InteriorDesignPage | Wait clickable: 室内设计页继续按钮
+2026-05-23 17:08:10,926 | INFO | InteriorDesignPage | Wait gone: 室内设计页房间图上传中
+2026-05-23 17:08:10,969 | INFO | InteriorDesignPage | Wait clickable: 室内设计页继续按钮
+2026-05-23 17:08:11,202 | INFO | InteriorDesignPage | Tap: 室内设计页继续按钮
+2026-05-23 17:08:11,204 | INFO | InteriorDesignPage | Wait clickable: 室内设计页继续按钮
+2026-05-23 17:08:12,103 | INFO | InteriorDesignPage | Wait visible: 室内设计页装修风格步骤标题
+2026-05-23 17:08:15,624 | INFO | InteriorDesignPage | Wait visible: 室内设计页装修风格步骤标题
+2026-05-23 17:08:15,743 | INFO | InteriorDesignPage | Wait visible: 室内设计页装修风格步骤标题
+2026-05-23 17:08:19,077 | INFO | InteriorDesignPage | Wait visible: 室内设计页装修风格步骤标题
+2026-05-23 17:08:19,295 | INFO | InteriorDesignPage | Wait visible: 室内设计页现代简约风格
+2026-05-23 17:08:19,457 | INFO | InteriorDesignPage | Tap element by rect: 室内设计页现代简约风格 at 0.50, 0.50 -> (104, 274)
+2026-05-23 17:08:19,877 | INFO | InteriorDesignPage | Wait clickable: 室内设计页继续按钮
+2026-05-23 17:08:20,100 | INFO | InteriorDesignPage | Tap: 室内设计页继续按钮
+2026-05-23 17:08:20,100 | INFO | InteriorDesignPage | Wait clickable: 室内设计页继续按钮
+2026-05-23 17:08:20,764 | INFO | InteriorDesignPage | Wait visible: 室内设计页设计模式步骤标题
+2026-05-23 17:08:24,332 | INFO | InteriorDesignPage | Wait visible: 室内设计页设计模式步骤标题
+2026-05-23 17:08:24,561 | INFO | InteriorDesignPage | Wait visible: 室内设计页设计模式步骤标题
+2026-05-23 17:08:28,041 | INFO | InteriorDesignPage | Wait visible: 室内设计页设计模式步骤标题
+2026-05-23 17:08:28,210 | INFO | InteriorDesignPage | Wait visible: 室内设计页保留结构模式
+2026-05-23 17:08:31,564 | INFO | InteriorDesignPage | Wait visible: 室内设计页保留结构模式
+2026-05-23 17:08:35,402 | INFO | InteriorDesignPage | Tap first design mode card fallback
+2026-05-23 17:08:35,527 | INFO | InteriorDesignPage | Tap screen at percent: 0.50, 0.34 -> (196, 289)
+2026-05-23 17:08:35,927 | INFO | InteriorDesignPage | Wait clickable: 室内设计页继续按钮
+2026-05-23 17:08:36,109 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:08:38,364 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:08:40,723 | INFO | HomePage | Wait visible: 自定义返回按钮
+2026-05-23 17:08:45,170 | INFO | HomePage | Wait visible: 导航栏返回按钮
+2026-05-23 17:08:47,457 | INFO | HomePage | Tap screen at percent: 0.06, 0.09 -> (23, 76)
+2026-05-23 17:08:47,955 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:08:50,355 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:08:52,629 | INFO | HomePage | Wait visible: 自定义返回按钮
+2026-05-23 17:08:57,096 | INFO | HomePage | Wait visible: 导航栏返回按钮
+2026-05-23 17:08:59,350 | INFO | HomePage | Tap screen at percent: 0.06, 0.09 -> (23, 76)
+2026-05-23 17:08:59,755 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:09:02,071 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 17:09:04,306 | INFO | HomePage | Wait visible: 自定义返回按钮
+2026-05-23 17:09:08,618 | INFO | HomePage | Wait visible: 导航栏返回按钮
+2026-05-23 17:09:10,807 | INFO | HomePage | Tap screen at percent: 0.06, 0.09 -> (23, 76)
+2026-05-23 17:09:11,220 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:09:12,227 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 17:09:12,362 | INFO | HomePage | Wait visible: 首页功能卡片-变换风格
+2026-05-23 17:09:12,558 | INFO | HomePage | Wait visible: 首页功能卡片-更换软装

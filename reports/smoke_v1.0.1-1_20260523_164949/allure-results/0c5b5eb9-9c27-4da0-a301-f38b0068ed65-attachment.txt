@@ -1,0 +1,78 @@
+2026-05-23 16:58:11,834 | INFO | TestExecutor | Run test case 5 | 非会员完成更换软装创作流程后跳转订阅页
+2026-05-23 16:58:11,842 | INFO | TestExecutor | Skip pre-grant photos permission: applesimutils binary has not been found in your PATH. Please install it ('brew tap wix/brew && brew install wix/brew/applesimutils') to be able to change application permissions
+2026-05-23 16:58:11,846 | INFO | AgreementDialog | Wait visible: 协议同意按钮
+2026-05-23 16:58:16,976 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 16:58:19,336 | INFO | MainTabPage | Wait visible: 首页 Tab 文本
+2026-05-23 16:58:21,581 | INFO | OnboardingPage | Wait visible: 引导页跳过按钮
+2026-05-23 16:58:21,668 | INFO | OnboardingPage | Tap: 引导页跳过按钮
+2026-05-23 16:58:21,668 | INFO | OnboardingPage | Wait clickable: 引导页跳过按钮
+2026-05-23 16:58:22,637 | INFO | OnboardingPage | Wait gone: 引导页跳过按钮
+2026-05-23 16:58:22,912 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 16:58:23,424 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 16:58:23,926 | INFO | MainTabPage | Wait visible: 首页 Tab
+2026-05-23 16:58:24,772 | INFO | MainTabPage | Tap: 首页 Tab
+2026-05-23 16:58:24,772 | INFO | MainTabPage | Wait clickable: 首页 Tab
+2026-05-23 16:58:26,344 | INFO | StartupOverlayPage | Wait visible: 新人好礼立即体验按钮
+2026-05-23 16:58:29,791 | INFO | StartupOverlayPage | Wait visible: 新人好礼标题
+2026-05-23 16:58:33,127 | INFO | StartupOverlayPage | Wait visible: 首周特惠暂时不了按钮
+2026-05-23 16:58:36,445 | INFO | SubscriptionPage | Wait visible: 订阅页订阅/购买按钮
+2026-05-23 16:58:39,790 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 16:58:39,918 | INFO | HomePage | Wait visible: 首页菜单按钮
+2026-05-23 16:58:40,072 | INFO | HomePage | Wait visible: 首页功能卡片-变换风格
+2026-05-23 16:58:40,202 | INFO | HomePage | Wait visible: 首页功能卡片-更换软装
+2026-05-23 16:58:40,376 | INFO | HomePage | Wait visible: 首页功能卡片-更换软装
+2026-05-23 16:58:40,556 | INFO | HomePage | Tap: 首页功能卡片-更换软装
+2026-05-23 16:58:40,556 | INFO | HomePage | Wait clickable: 首页功能卡片-更换软装
+2026-05-23 16:58:41,107 | INFO | FurnitureReplacePage | Wait visible: 更换软装页标题
+2026-05-23 16:58:41,267 | INFO | FurnitureReplacePage | Tap: 更换软装页上传图片按钮
+2026-05-23 16:58:41,267 | INFO | FurnitureReplacePage | Wait clickable: 更换软装页上传图片按钮
+2026-05-23 16:58:41,887 | INFO | UploadActionSheet | Wait visible: 上传弹窗相册按钮
+2026-05-23 16:58:45,122 | INFO | UploadActionSheet | Wait visible: 上传弹窗相册文案
+2026-05-23 16:58:45,235 | INFO | UploadActionSheet | Tap element by rect: 上传弹窗相册文案 at 0.50, 0.50 -> (196, 714)
+2026-05-23 16:58:45,896 | INFO | IOSPhotoPickerPage | Wait visible: 相册权限系统弹窗
+2026-05-23 16:58:47,062 | INFO | IOSPhotoPickerPage | Wait visible: 最近项目相簿
+2026-05-23 16:58:49,167 | INFO | IOSPhotoPickerPage | Wait visible: 最近项目相簿
+2026-05-23 16:58:51,184 | INFO | IOSPhotoPickerPage | Wait visible: 所有照片相簿
+2026-05-23 16:58:53,753 | INFO | IOSPhotoPickerPage | Wait visible: 全部照片相簿
+2026-05-23 16:58:56,299 | INFO | IOSPhotoPickerPage | Wait visible: Recents album
+2026-05-23 16:58:58,490 | INFO | IOSPhotoPickerPage | Wait visible: Recents album
+2026-05-23 16:59:01,207 | INFO | IOSPhotoPickerPage | Wait visible: All Photos album
+2026-05-23 16:59:07,379 | INFO | IOSPhotoPickerPage | Photo picker element counts — Cell:0 Button:6 Image:28
+2026-05-23 16:59:07,380 | INFO | IOSPhotoPickerPage | Wait visible: 系统相册第一个可选单元格
+2026-05-23 16:59:18,191 | INFO | IOSPhotoPickerPage | Wait visible: 系统相册第一张可见图片
+2026-05-23 16:59:20,305 | INFO | IOSPhotoPickerPage | Tap element by rect: 系统相册第一张可见图片 at 0.50, 0.50 -> (64, 189)
+2026-05-23 16:59:21,292 | INFO | IOSPhotoPickerPage | Wait visible: 相册完成按钮
+2026-05-23 16:59:22,347 | INFO | IOSPhotoPickerPage | Wait visible: 相册完成按钮
+2026-05-23 16:59:23,482 | INFO | IOSPhotoPickerPage | Wait visible: 相册添加按钮
+2026-05-23 16:59:24,630 | INFO | IOSPhotoPickerPage | Wait visible: 相册添加按钮
+2026-05-23 16:59:25,748 | INFO | IOSPhotoPickerPage | Wait visible: 相册选取按钮
+2026-05-23 16:59:26,871 | INFO | IOSPhotoPickerPage | Wait visible: 相册选取按钮
+2026-05-23 16:59:28,159 | INFO | IOSPhotoPickerPage | Wait visible: 使用照片按钮
+2026-05-23 16:59:29,408 | INFO | IOSPhotoPickerPage | Wait visible: 使用照片按钮
+2026-05-23 16:59:30,600 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Done button
+2026-05-23 16:59:31,736 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Done button
+2026-05-23 16:59:33,093 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Add button
+2026-05-23 16:59:34,221 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Add button
+2026-05-23 16:59:35,366 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Choose button
+2026-05-23 16:59:36,495 | INFO | IOSPhotoPickerPage | Wait visible: Photo picker Choose button
+2026-05-23 16:59:37,631 | INFO | IOSPhotoPickerPage | Wait visible: Use Photo button
+2026-05-23 16:59:38,724 | INFO | IOSPhotoPickerPage | Wait visible: Use Photo button
+2026-05-23 16:59:39,851 | INFO | FurnitureReplacePage | Wait visible: 更换软装页继续按钮
+2026-05-23 16:59:39,944 | INFO | FurnitureReplacePage | Tap: 更换软装页继续按钮
+2026-05-23 16:59:39,944 | INFO | FurnitureReplacePage | Wait clickable: 更换软装页继续按钮
+2026-05-23 16:59:40,562 | INFO | FurnitureReplacePage | Draw paint stroke: (78,383) → (314,383)
+2026-05-23 16:59:41,278 | INFO | FurnitureReplacePage | Tap: 更换软装页继续按钮
+2026-05-23 16:59:41,278 | INFO | FurnitureReplacePage | Wait clickable: 更换软装页继续按钮
+2026-05-23 16:59:41,785 | INFO | FurnitureReplacePage | Wait visible: 更换软装步骤3描述输入框
+2026-05-23 16:59:41,870 | INFO | FurnitureReplacePage | Input '把抹掉的区域替换为一个平板电脑' into 更换软装步骤3描述输入框
+2026-05-23 16:59:44,155 | INFO | FurnitureReplacePage | Wait visible: iOS 键盘完成按钮
+2026-05-23 16:59:48,229 | INFO | FurnitureReplacePage | Wait visible: iOS 键盘完成按钮
+2026-05-23 16:59:49,346 | INFO | FurnitureReplacePage | Tap keyboard done coordinate fallback
+2026-05-23 16:59:49,480 | INFO | FurnitureReplacePage | Tap screen at percent: 0.88, 0.80 -> (345, 681)
+2026-05-23 16:59:50,076 | INFO | FurnitureReplacePage | Wait visible: iOS 键盘完成按钮
+2026-05-23 16:59:52,482 | INFO | FurnitureReplacePage | Wait visible: iOS 键盘完成按钮
+2026-05-23 16:59:53,877 | INFO | FurnitureReplacePage | Wait visible: 更换软装步骤3立即更换按钮
+2026-05-23 16:59:58,883 | INFO | FurnitureReplacePage | Wait visible: 更换软装步骤3立即更换按钮文案
+2026-05-23 16:59:59,006 | INFO | FurnitureReplacePage | Tap element by rect: 更换软装步骤3立即更换按钮文案 at 0.50, 0.50 -> (196, 788)
+2026-05-23 16:59:59,433 | INFO | SubscriptionPage | Wait visible: 订阅页订阅/购买按钮
+2026-05-23 17:00:09,482 | INFO | SubscriptionPage | Wait visible: 订阅页购买按钮文本
