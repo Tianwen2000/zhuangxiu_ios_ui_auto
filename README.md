@@ -1,4 +1,4 @@
-# xiangmu jieshao
+# zhuangxiu_ios_ui_auto
 
 这是给 `furnish` App 用的 iOS UI 自动化项目。现在的主流程很简单：
 
@@ -24,7 +24,7 @@ docs/       项目说明、排坑笔记、面试梳理
 如果你还在上一级 `ui_auto/`，先进入项目目录：
 
 ```bash
-cd "xiang mang mu1"
+cd zhuangxiu_ios_ui_auto
 ```
 
 第一次运行先装依赖：
