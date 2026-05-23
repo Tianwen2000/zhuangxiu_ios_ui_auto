@@ -1,4 +1,4 @@
-# xiang mang mu1
+# xiangmu jieshao
 
 这是给 `furnish` App 用的 iOS UI 自动化项目。现在的主流程很简单：
 
